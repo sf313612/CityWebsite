@@ -1,0 +1,179 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+body{
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  width:100%;
+  height: 100%;
+}
+
+.city-title{
+  color: #1B1D1F;
+font-size: 44px;
+font-weight: 600;
+line-height: 48px;
+margin-bottom: 36px;
+  margin-top: 0;
+}
+
+.city-dscr{color:  #1B1D1F;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px; 
+}
+
+.city-page {
+  background: url("img/background.jpg");
+  width:100%;
+  height: 100%;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.city-page1 {
+  background: url("img1/background.jpg");
+  width:100%;
+  height: 100%;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.city-page2 {
+  background: url("img2/background.jpg");
+  width:100%;
+  height: 100%;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.city-page3 {
+  background: url("img3/background.jpg");
+  width:100%;
+  height: 100%;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.city-page4 {
+  background: url("img4/background.jpg");
+  width:100%;
+  height: 100%;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.city-page5 {
+  background: url("img5/background.jpg");
+  width:100%;
+  height: 100%;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.city-page6 {
+  background: url("img6/background.jpg");
+  width:100%;
+  height: 100%;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.city-page7 {
+  background: url("img7/background.jpg");
+  width:100%;
+  height: 100%;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.city-page8 {
+  background: url("img8/background.jpg");
+  width:100%;
+  height: 100%;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.city-page9 {
+  background: url("img9/background.jpg");
+  width:100%;
+  height: 100%;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.wrapper{
+  width: 1170px;
+  height: 100%;
+  margin: avto;
+  margin-left: 10%;
+  display: flex;
+  align-items: center ;
+  position: relative;
+}
+
+.city-text-container{
+  border-radius: 40px;
+ background: #FFF;
+  padding-left: 60px;
+  padding-top: 60px;
+  padding-right: 60px;
+  padding-bottom: 60px;
+  box-sizing: border-box;
+  width: 573px;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 1.19;
+  letter-spacing: 0.03em;
+  color: #99D03E;
+  position: absolute;
+  left: 0;
+  top: 32px;
+}
+
+.header-logo-color {
+  color: #000000;
+}
+
+.city-gallery{
+  padding-top: 100px ;
+  padding-bottom: 100px;
+  text-align: center ;
+  box-sizing: border-box;
+  
+}
+
+.city-gallery-title{
+  color: #1B1D1F;
+font-size: 44px;
+font-weight: 600;
+line-height: 48px; 
+margin-bottom:80px;
+margin-top: 0;
+}
+
+.gallery{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.gallery-button{
+  width: calc(50% - 24px *3 / 4);
+  margin-bottom: 24px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-radius: 48px;
+  padding: 0;
+}
+
+.gallery-image{
+  width: 100%;
+  border-radius: 48px;
+}
